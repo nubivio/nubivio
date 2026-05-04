@@ -21,4 +21,4 @@ Privéwerk en klantcode blijven privé.
 
 Website: [nubivio.nl](https://nubivio.nl)
 LinkedIn: [linkedin.com/company/nubivio](https://www.linkedin.com/company/nubivio)
-E-mail: [hello@nubivio.nl](mailto:hello@nubivio.nl)
+E-mail: [info@nubivio.nl](mailto:info@nubivio.nl)
